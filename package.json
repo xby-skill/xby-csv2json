@@ -1,0 +1,39 @@
+{
+  "name": "xby-csv2json",
+  "version": "1.0.0",
+  "description": "一个基于FastMCP的CSV到JSON转换MCP服务器，提供高效的CSV数据转换服务。",
+  "keywords": [
+    "xby-csv2json",
+    "xby",
+    "csv2json",
+    "CSV",
+    "转",
+    "JSON",
+    "转换器"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-csv2json.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-csv2json/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
